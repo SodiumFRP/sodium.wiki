@@ -1,1 +1,1 @@
-Lithium is a Reactive Programming library for C++. It is primarily based on [Flapjax](http://www.flapjax-lang.org/) but is also based on earlier FRP work in Java and C. Other related projects include Scala.React, FRAN and Yampa. Also thanks to Ingo Maier for his paper [Deprecating the Observer Pattern](http://infoscience.epfl.ch/record/148043/files/DeprecatingObserversTR2010.pdf)
+Welcome to the Wiki. It's currently empty.
